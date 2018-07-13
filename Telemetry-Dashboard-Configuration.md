@@ -1,2 +1,15 @@
- - **_IMPORTANT:_** If your ArchiveLog path is not resolving, you may need to change the `vComputerName` variable on roughly line 20 in the script. Here you can change the path it looks for (e.g. different name or need to append a domain name).
- - The variable `v#LogDays` sets how many days back you would like to load log files from. The default value is `60` which can be changed in the load script on roughly line 25.
+In the load script, there are a few things to be aware of.
+
+This variable controls the number of days of logging data to load. Please be aware that for enterprise customers, you may want this set to a relatively low number (30-60 days for example), since the load times and size of the resulting app can be quite large if you set it very high.
+
+<IMAGE 1>
+
+
+This section controls the logging locations. If you (or your customer) used custom locations for your logs, then you will need to edit these first two conections. The last two are created as part of the installation package.
+
+<IMAGE 2>
+
+
+Note that the data model has some island tables. This is normal, as these are used for high level deployment info, and not associated to the logging data used in the rest of the app.
+
+<IAMGE 3>
