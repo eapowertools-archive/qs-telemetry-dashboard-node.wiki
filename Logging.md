@@ -66,9 +66,3 @@ GenericObject::GetLayout|Calculating a hypercube (e.g. chart object)
 #### Comments
  - For best overall representation of the time it takes for an operation to complete, use ProcessTime.
  - _About ERROR and WARNING log level designations:_ These designations were used because it conveniently fit into the existing logging and QMC frameworks. A row of telemetry information written out as an error or warning **_does not at all mean the engine had a warning or error condition_** that should require investigation or remedy unless you are interested in optimizing performance. It is simply a means of reporting on the thresholds set within the engine settings.ini file and it provides a means to log relevant information without generating overly verbose log files.
-
-
-
-
- - **_IMPORTANT:_** If your ArchiveLog path is not resolving, you may need to change the `vComputerName` variable on roughly line 20 in the script. Here you can change the path it looks for (e.g. different name or need to append a domain name).
- - The variable `v#LogDays` sets how many days back you would like to load log files from. The default value is `60` which can be changed in the load script on roughly line 25.
