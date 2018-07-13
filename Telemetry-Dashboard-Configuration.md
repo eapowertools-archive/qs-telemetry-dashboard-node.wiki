@@ -1,0 +1,2 @@
+ - **_IMPORTANT:_** If your ArchiveLog path is not resolving, you may need to change the `vComputerName` variable on roughly line 20 in the script. Here you can change the path it looks for (e.g. different name or need to append a domain name).
+ - The variable `v#LogDays` sets how many days back you would like to load log files from. The default value is `60` which can be changed in the load script on roughly line 25.

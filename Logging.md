@@ -4,17 +4,18 @@
 	 - **Error:** Activity meeting the ‘error’ threshold will be logged
 	 - **Warning**: Activity meeting the ‘error’ and ‘warning’ thresholds will be logged
 	 - **Info**: All activity will be logged
+	 - **Debug**: All activity will be logged
+	 - **Fatal**: Only fatal activities will be logged
 
-	Note that log levels **Fatal** and **Debug** are not applicable in this scenario.
-
-	Also note that the **Info** log level should be used only during troubleshooting as it can produce very large log files.  It is recommended during normal operations to use the Error or Warning settings.
+	Note that the **Fatal** log level is not applicable in this scenario, and that the Debug log level will mimic what the Info level does. For consistency, please use only **Off**, **Info**, **Warning** or **Error** level for this log file, unless otherwise instructed by Qlik Support or Services.   
 
  - Repeat for each engine for which telemetry should be enabled.
 
 
 ## Set Threshold Parameters
- - Edit C:\ProgramData\Qlik\Sense\Engine\Setings.ini.  If the file does not exist, create it.  You may need to open the file as an administrator to make changes.
- - Set the values below.  It is recommended to start with high threshold values and only decrease them as you become more aware of how your particular environment performs.  Too low of values will create very large log files.
+ - Please note – this will only take effect if you are on the Feb 2018 Qlik Sense release, or newer.
+ - For each engine in your site/environment, edit the C:\ProgramData\Qlik\Sense\Engine\Setings.ini file.  If the file does not exist, create it.  You may need to open the file as an administrator to make changes.
+ - Set the values below.  It is recommended to start with high threshold values and only decrease them as you become more aware of how your particular environment performs.  Too low of values will create very large log files.   You can change these to meet your needs.
     ```
     [Settings 7]
     ErrorPeakMemory=2147483648
@@ -37,10 +38,8 @@ Note that is possible to track _only_ process time or peak memory.  It is not re
 
 
 ## Reading the logs
- - **_IMPORTANT:_** If your ArchiveLog path is not resolving, you may need to change the `vComputerName` variable on roughly line 20 in the script. Here you can change the path it looks for (e.g. different name or need to append a domain name).
- - The variable `v#LogDays` sets how many days back you would like to load log files from. The default value is `60` which can be changed in the load script on roughly line 25.
- - Telemetry data is logged to C:\ProgramData\Qlik\Sense\Log\Engine\Trace\<hostname>_QixPerformance_Engine.txt and rolls to the ArchiveLog folder in your ServiceCluster share.
- - In addition to the common fields found described here (http://help.qlik.com/en-US/sense/November2017/Subsystems/PlanningQlikSenseDeployments/Content/Deployment/Server-Logging-Tracing-Log-File-Format-Common-Fields.htm), fields relevent to telemetry are:
+ - Telemetry data is logged to `C:\ProgramData\Qlik\Sense\Log\Engine\Trace\<hostname>_QixPerformance_Engine.txt` and rolls to the ArchiveLog folder in your ServiceCluster share (this is the default location, and could have been modified to a different location).
+ - In addition to the common fields found described here [http://help.qlik.com/en-US/sense/November2017/Subsystems/PlanningQlikSenseDeployments/Content/Deployment/Server-Logging-Tracing-Log-File-Format-Common-Fields.htm](http://help.qlik.com/en-US/sense/November2017/Subsystems/PlanningQlikSenseDeployments/Content/Deployment/Server-Logging-Tracing-Log-File-Format-Common-Fields.htm), fields relevent to telemetry are:
 	 - **Level**: The logging level threshold the engine operation met.
 	 - **ActiveUserId**: The User ID of the user performing the operation.
 	 - **Method**: The engine operation itself. See _Important Engine Operations_ below for more.
@@ -51,6 +50,7 @@ Note that is possible to track _only_ process time or peak memory.  It is not re
 	 - **ProcessTime**: The end-to-end clock time for a request including internal engine operations to return the result.
 	 - **WorkTime**: Effectively the same as ProcessTime excluding internal engine operations to return the result.  Will report very slightly shorter time than ProcessTime.
 	 - **TraverseTime**: Time spent running the inference engine (i.e, the green, white, and grey).
+
 
 ### Important Engine Operations
 The **Method** column details each engine operation and are too numerous to completely detail. The most relevent methods to investigate are as follows and will be the most common methods that show up in the logs if a **Warning** or  **Error** log entry is written.
@@ -66,3 +66,9 @@ GenericObject::GetLayout|Calculating a hypercube (e.g. chart object)
 #### Comments
  - For best overall representation of the time it takes for an operation to complete, use ProcessTime.
  - _About ERROR and WARNING log level designations:_ These designations were used because it conveniently fit into the existing logging and QMC frameworks. A row of telemetry information written out as an error or warning **_does not at all mean the engine had a warning or error condition_** that should require investigation or remedy unless you are interested in optimizing performance. It is simply a means of reporting on the thresholds set within the engine settings.ini file and it provides a means to log relevant information without generating overly verbose log files.
+
+
+
+
+ - **_IMPORTANT:_** If your ArchiveLog path is not resolving, you may need to change the `vComputerName` variable on roughly line 20 in the script. Here you can change the path it looks for (e.g. different name or need to append a domain name).
+ - The variable `v#LogDays` sets how many days back you would like to load log files from. The default value is `60` which can be changed in the load script on roughly line 25.
