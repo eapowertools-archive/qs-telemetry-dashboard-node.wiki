@@ -14,7 +14,7 @@
 
 ## Set Threshold Parameters
  - Please note – this will only take effect if you are on the Feb 2018 Qlik Sense release, or newer.
- - For each engine in your site/environment, edit the C:\ProgramData\Qlik\Sense\Engine\Setings.ini file.  If the file does not exist, create it.  You may need to open the file as an administrator to make changes.
+ - For each engine in your site/environment, edit the C:\ProgramData\Qlik\Sense\Engine\settings.ini file.  If the file does not exist, create it.  You may need to open the file as an administrator to make changes.
  - Set the values below.  It is recommended to start with high threshold values and only decrease them as you become more aware of how your particular environment performs.  Too low of values will create very large log files.   You can change these to meet your needs.
     ```
     [Settings 7]
