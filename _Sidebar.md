@@ -8,4 +8,6 @@
 
 [**Telemetry Dashboard Configuration**](https://github.com/eapowertools/qs-telemetry-dashboard/wiki/Telemetry-Dashboard-Configuration)  
 
+[**Multinode Considerations**](https://github.com/eapowertools/qs-telemetry-dashboard/wiki/Multinode-Considerations)  
+
 [**Upgrade/Uninstall**](https://github.com/eapowertools/qs-telemetry-dashboard/wiki/Upgrade-Uninstall)  
