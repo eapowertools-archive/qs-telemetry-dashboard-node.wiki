@@ -1,8 +1,8 @@
 [**Home**](https://github.com/eapowertools/qs-telemetry-dashboard/wiki)  
 
-[**Enabling Telemtry Logging**](https://github.com/eapowertools/qs-telemetry-dashboard/wiki/Logging)  
+[**Enabling Telemetry Logging**](https://github.com/eapowertools/qs-telemetry-dashboard/wiki/Logging)  
 
-[**Telemtry Logging Performance Considerations**](https://github.com/eapowertools/qs-telemetry-dashboard/wiki/Logging-Performance)  
+[**Telemetry Logging Performance Considerations**](https://github.com/eapowertools/qs-telemetry-dashboard/wiki/Logging-Performance)  
 
 [**Installation**](https://github.com/eapowertools/qs-telemetry-dashboard/wiki/Installation)  
 
