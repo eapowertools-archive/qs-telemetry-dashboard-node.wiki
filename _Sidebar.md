@@ -11,3 +11,7 @@
 [**Multinode Considerations**](https://github.com/eapowertools/qs-telemetry-dashboard/wiki/Multinode-Considerations)  
 
 [**Upgrade/Uninstall**](https://github.com/eapowertools/qs-telemetry-dashboard/wiki/Upgrade-Uninstall)  
+
+**Advanced Usage**:
+
+[**Scheduling TelemetryDashboard 1 Generate Metadata**](https://github.com/eapowertools/qs-telemetry-dashboard/wiki/Scheduling-TelemetryDashboard-1-Generate-Metadata)  
