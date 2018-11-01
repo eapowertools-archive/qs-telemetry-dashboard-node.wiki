@@ -12,6 +12,7 @@
 
 [**Upgrade/Uninstall**](https://github.com/eapowertools/qs-telemetry-dashboard/wiki/Upgrade-Uninstall)  
 
-**Advanced Usage**:
+[**Frequenty Asked Questions**](https://github.com/eapowertools/qs-telemetry-dashboard/wiki/FAQ)  
 
+**Advanced Usage**:
 [**Scheduling TelemetryDashboard 1 Generate Metadata**](https://github.com/eapowertools/qs-telemetry-dashboard/wiki/Scheduling-TelemetryDashboard-1-Generate-Metadata)  
