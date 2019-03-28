@@ -1,7 +1,7 @@
 ## Logging Volumes and Impacts to Engine(s)
 A complete set of performance tests were run against each level noted above as relevant, and those results were captured in a separate document, called **Qlik Sense Telemetry Logging Impacts – June 2018.doc**.
 
-### A summary of those test results is shown here, for a test of 200 concurrent users hitting 8 apps simultaeously:
+### A summary of those test results is shown here, for a test of 200 concurrent users hitting 8 apps simultaneously:
 #### Results – Average Response Time
 ![](https://raw.githubusercontent.com/wiki/eapowertools/qs-telemetry-dashboard/imgs/loggingPerf1.png)
 
