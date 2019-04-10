@@ -14,5 +14,7 @@
 
 [**Frequenty Asked Questions**](https://github.com/eapowertools/qs-telemetry-dashboard/wiki/FAQ)  
 
+[**Video Resources**](https://github.com/eapowertools/qs-telemetry-dashboard/wiki/Video-Resources)  
+
 **Advanced Usage**:  
 [**Scheduling TelemetryDashboard 1 Generate Metadata**](https://github.com/eapowertools/qs-telemetry-dashboard/wiki/Scheduling-TelemetryDashboard-1-Generate-Metadata)  
