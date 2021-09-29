@@ -19,9 +19,9 @@ In the event that the uninstaller fails to remove the Telemetry Dashboard from y
 
   #### Registry
   There are 3 areas of the registry where you need to delete keys in order to fully remove the Telemetry Dashboard  
-    - Computer\HKEY_CLASSES_ROOT\Installer\Products\
+  - Computer\HKEY_CLASSES_ROOT\Installer\Products\
     Under Products, you'll need to find a key that is associated with 'TelemetryDashboard'. The list shouldn't be long, but you can use the search functionality.  
-    - Computer\HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Uninstall
+  - Computer\HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Uninstall
     The key under Uninstall will be the same as above. You will need to find the ID associated to 'TelemetryDashboard' and remove the whole folder.  
-    - Computer\HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\Folders
+  - Computer\HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\Folders
     Under Folders, there will be MANY keys, only select the keys that have the path with your Qlik Sense share folder, followed by TelemetryDashboard. **Example: //myMachine/share/TelemetryDashboard**. There will be quite a few of these, select all of the individual keys and remove them.  
