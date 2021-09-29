@@ -4,3 +4,10 @@
   
 ## Manual Uninstall
 In the event that the uninstaller fails to remove the Telemetry Dashboard from your system, you can follow the steps listed to remove the Telemetry Dashboard in its entirety.
+  #### Qlik Sense share folder
+  - Locate your Qlik Sense share folder. This will be the folder listed under 'Root folder' in the 'Service Cluster' settings in the QMC. Once you find this folder, navigate to it, and delete the 'TelemetryDashboard' folder that exists within it.
+
+  #### Qlik Sense content
+  - There are 5 assets that get created in the Qlik Sense environment that also need to be deleted.
+    - Data connection - EngineSettingsFolder
+    - and TelemetryMetadata.
