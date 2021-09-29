@@ -9,11 +9,11 @@ In the event that the uninstaller fails to remove the Telemetry Dashboard from y
 
   #### Qlik Sense content
   There are 5 assets that get created in the Qlik Sense environment that also need to be deleted.  
-    - Data connection - EngineSettingsFolder  
-    - Data connection -  TelemetryMetadata  
-    - Task - TelemetryDashboard-1-Generate-Metadata  
-    - Task - TelemetryDashboard-2-Reload-Dashboard  
-    - App - Telemetry Dashboard  
+  - Data connection - EngineSettingsFolder  
+  - Data connection -  TelemetryMetadata  
+  - Task - TelemetryDashboard-1-Generate-Metadata  
+  - Task - TelemetryDashboard-2-Reload-Dashboard  
+  - App - Telemetry Dashboard  
 
 *note that if you delete the app first, it will in turn delete the associated reload task 'TelemetryDashboard-2-Reload-Dashboard'*
 
